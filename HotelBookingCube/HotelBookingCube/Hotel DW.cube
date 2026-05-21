@@ -1,0 +1,1306 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="59f0e0c7-a7c8-49c9-9ca6-ab3ec17e4649" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Hotel DW</ID>
+  <Name>Hotel DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="20" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-2044" scrolltop="-788" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="12510" y="16023" backcolor="16777215" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_DATE" left="5578" top="11110" logicalid="10" controlid="1" masterid="0" hint1="0" hint2="0" width="4741" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000c00008512000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_DATE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="FACT_RESERVATION" left="5420" top="5067" logicalid="11" controlid="2" masterid="0" hint1="0" hint2="0" width="4509" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000c00009d11000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FACT_RESERVATION" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_HOTEL" left="20" top="5606" logicalid="12" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000c0000b80b00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_HOTEL" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_CHANNEL" left="12329" top="6146" logicalid="13" controlid="4" masterid="0" hint1="0" hint2="0" width="3768" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000c0000b80e000003090000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_CHANNEL" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_CUSTOMER_PROFILE" left="5822" top="0" logicalid="14" controlid="5" masterid="0" hint1="0" hint2="0" width="3704" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000c0000780e00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DIM_CUSTOMER_PROFILE" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="7374" top="9233" logicalid="15" controlid="6" masterid="0" hint1="0" hint2="0" width="974" height="2377" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FACT_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="8" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7948" y="11110" />
+              <point x="7948" y="10671" />
+              <point x="7674" y="10671" />
+              <point x="7674" y="9533" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="7275" top="2168" logicalid="16" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FACT_customer_profile_id]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="2" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7674" y="2667" />
+              <point x="7674" y="5067" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="9629" top="6900" logicalid="17" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FACT_Channel]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="2" sourceattachpoint="16" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12329" y="7299" />
+              <point x="11129" y="7299" />
+              <point x="11129" y="7300" />
+              <point x="9929" y="7300" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline" left="2720" top="6900" logicalid="18" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FACT_RESERVATION-DIM_HOTEL]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="2" sourceattachpoint="15" destattachpoint="20" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3020" y="7299" />
+              <point x="4220" y="7299" />
+              <point x="4220" y="7300" />
+              <point x="5420" y="7300" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-2044</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-788</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="957012e6-e689-4348-91e6-a58ca58846f2">
+      <ID>DIM CUSTOMER PROFILE</ID>
+      <Name>DIM CUSTOMER PROFILE</Name>
+      <Translations>
+        <Translation dwd:design-time-name="5042f238-8a67-4b6a-8517-1c226bd840d6">
+          <Language>1036</Language>
+          <Caption>Profil Client</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>DIM CUSTOMER PROFILE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="64383202-a6c7-4bfb-a947-81c06c8fc084">
+          <AttributeID>Customer Profile Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="243c29da-da77-401e-be21-1f829037b7d4">
+          <AttributeID>Is Repeated Guest</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c1ece5b1-b9ef-4038-bb2d-eb3821f8ad8f">
+          <AttributeID>Country Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="731e3c16-f81e-4f9e-81c5-818afca8b88e">
+          <AttributeID>Country</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8f9ca9c4-bbf7-4c9e-a4af-7305bf281aac">
+          <AttributeID>Customer Bk</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="e26860e3-bcd8-4eae-8e86-90e7eb4dfc6b">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="9c193708-0202-424b-a006-b9a2bf9004d3">
+      <ID>DIM DATE</ID>
+      <Name>DIM DATE</Name>
+      <Translations>
+        <Translation dwd:design-time-name="a90e2f4a-bb00-4e4e-8814-8d98d0c8a6ac">
+          <Language>1036</Language>
+          <Caption>Date</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>DIM DATE</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="d49bd5d6-78a3-4d36-b2e5-10c61e70fca1">
+          <AttributeID>Date Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="32db0d81-882c-49f4-b391-1597c6ca9488">
+          <AttributeID>Arrival Date Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3e45b1cc-5219-451c-8e70-b3041f5b0692">
+          <AttributeID>Semester</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0739aef1-02a0-4766-8500-97f1bfaaa513">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="63eeafc2-3dcc-4085-968f-d529354d2155">
+          <AttributeID>Arrival Date Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ab247688-2cfa-43bd-9172-b43b51285690">
+          <AttributeID>Full Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6d4b9f90-16f8-40da-aa32-71ac429d9ede">
+          <AttributeID>Arrival Date Day Of Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5a1c5950-1843-4134-84b0-c9f7a8d62146">
+          <AttributeID>Date Bk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4f2db7e9-e794-4544-86cd-2914d9afc126">
+          <AttributeID>Arrival Date Week Number</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c3cc0b1b-6c46-46bc-8a90-f6ca12a7c5ab">
+          <AttributeID>Arrival Date Month Num</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="d8b5f231-9819-4526-8d76-4e283c7ce745">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="824d8ad4-be50-4836-a856-61812c126031">
+      <ID>DIM CHANNEL</ID>
+      <Name>DIM CHANNEL</Name>
+      <Translations>
+        <Translation dwd:design-time-name="bfabafa5-9c08-470a-a9d8-c87e6226be4f">
+          <Language>1036</Language>
+          <Caption>Canal Distribution</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>DIM CHANNEL</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="d7369844-b463-43d2-b148-0e77f774e2bb">
+          <AttributeID>Channel Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b95c0ac0-cc0f-419e-b5fd-4f0054ba178b">
+          <AttributeID>Distribution Channel</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cf2f629e-4f4b-4c10-bef9-446c4d42a3c3">
+          <AttributeID>Market Segment</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="42c0a075-4818-426c-ad12-92720409c66d">
+          <AttributeID>Channel Bk</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="a2c49951-b4f3-4c74-8de0-1df9e1f2e4c8">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="723add2a-b7a9-4079-ae49-8c56815628ed">
+      <ID>DIM HOTEL</ID>
+      <Name>DIM HOTEL</Name>
+      <Translations>
+        <Translation dwd:design-time-name="b20cda49-309c-4935-9949-b132ac8685d8">
+          <Language>1036</Language>
+          <Caption>Hôtel</Caption>
+        </Translation>
+      </Translations>
+      <DimensionID>DIM HOTEL</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="0b9081e3-ab68-4cd6-9009-c4e3ab4ad84c">
+          <AttributeID>Hotel Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2715234a-a353-4658-84cc-545c5be852d1">
+          <AttributeID>Total Rooms</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="52351d28-ba29-49b7-a69c-517b2caa430c">
+          <AttributeID>Hotel</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e33f99e5-0060-48da-bb42-7960254f0185">
+          <AttributeID>Hotel Bk</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="70b4a377-6a64-4c70-b317-c75137819cac">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <Perspectives>
+    <Perspective dwd:design-time-name="117be9ee-13b5-4bc7-96b9-afc068892ac5">
+      <ID>Perspective</ID>
+      <Name>Direction Generale</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Dimensions>
+        <Dimension dwd:design-time-name="81148ff9-146d-482f-8506-feda6a2e1c45">
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1a67b19b-9884-4ca2-b2b7-9776df349132">
+              <AttributeID>Customer Profile Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="89536741-0f33-48ef-8881-9c0fa353f2e9">
+              <AttributeID>Is Repeated Guest</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="2c79dcb3-ed24-4a75-ba51-82aec574e799">
+              <AttributeID>Country Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="eeb956e9-4d72-42bf-ab83-b1f8b879c4ea">
+              <AttributeID>Country</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="a818382c-883f-4f3a-a459-3531d5cd96b1">
+              <AttributeID>Customer Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="5a6e9827-3c57-4b64-a87a-39367fd36a27">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="21f6d138-66d2-47b9-a9ca-7afe2708f0e7">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c4e839ee-6313-40d5-b515-aeb24834ad87">
+              <AttributeID>Date Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="cde84750-8b1a-449d-9d66-c02e9c1a8a02">
+              <AttributeID>Arrival Date Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c25e7155-5770-4b1f-8229-9730a7db9d25">
+              <AttributeID>Semester</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="e009e3e6-5102-4c75-8e48-42e48d65ca65">
+              <AttributeID>Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8cf5426c-430b-4024-9c46-653f9238d3da">
+              <AttributeID>Arrival Date Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="b95f4544-9517-4867-9c6a-4737fef0bfc5">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="8285b564-2764-49a5-9a3e-0c11c9a6edfd">
+              <AttributeID>Arrival Date Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6be9eaf0-11fa-4827-9214-0c508559e095">
+              <AttributeID>Date Bk</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="806fa3c7-4f13-45f6-91ae-bc055d68ab68">
+              <AttributeID>Arrival Date Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="fb6b7af5-db80-4867-99a0-aaf7cf44cc78">
+              <AttributeID>Arrival Date Month Num</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="8ee685d0-2422-4eb5-8d1e-cc3f01a0aa77">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="2ecb5766-5dbc-4a5f-af0b-9421e6dfedf7">
+          <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="ccf0b821-912a-43d8-ab0e-99bd091dfd20">
+              <AttributeID>Hotel Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="778bffff-baac-4d7c-a124-3ff33f09d2c8">
+              <AttributeID>Total Rooms</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="00c2a39d-02e7-4665-8f66-1a9e0bbb1a2a">
+              <AttributeID>Hotel</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="d0e0dbad-e58a-40f6-a3a7-235d0ee772d4">
+              <AttributeID>Hotel Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension dwd:design-time-name="a7c65151-e150-442b-863f-9dfff6873342">
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="33afa3ab-c635-47e2-9b12-8e181e4b5590">
+              <AttributeID>Channel Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3124ec3b-0a9c-4923-9313-ea6ebe3258d6">
+              <AttributeID>Distribution Channel</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="fddb55b3-26c1-4187-ad2f-b8dff863fea9">
+              <AttributeID>Market Segment</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="777d1099-ad63-4935-96b6-170afa5ec36e">
+              <AttributeID>Channel Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="6f0adeb0-941e-4860-a32f-151339c955be">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+      </Dimensions>
+      <MeasureGroups>
+        <MeasureGroup dwd:design-time-name="26c4607e-66bc-4b03-ac01-a22f3cb72ef4">
+          <MeasureGroupID>FACT RESERVATION</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="69666f4a-4d79-4b1d-b4cc-c18d8d6f1857">
+              <MeasureID>Adr</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="304b2652-faf3-4199-ae33-9eef841648fe">
+              <MeasureID>Total Nights</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="a8c6528b-de2d-41d8-a32e-55082abcfe51">
+              <MeasureID>Total Revenue</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="00afbc87-aa60-4e44-9bbb-28c49f0a7bbd">
+              <MeasureID>Is Canceled</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="8a4075df-1846-4949-96b3-9f49d60e3141">
+              <MeasureID>FACT RESERVATION Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+      </MeasureGroups>
+      <Calculations>
+        <Calculation dwd:design-time-name="ca8a5247-b30e-4f45-bce4-6abf8438fc2b">
+          <Name>[Measures].[ADR Moyen]</Name>
+          <Type>Member</Type>
+        </Calculation>
+      </Calculations>
+      <Kpis>
+        <Kpi dwd:design-time-name="197f994e-9a56-4f5d-8462-7699b055fdd8">
+          <KpiID>KPI</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="4b01e3d5-6b8b-413f-b40f-0647918fa651">
+          <KpiID>KPI 1</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="90f1bb39-f736-46d7-866a-23483d3ced43">
+          <KpiID>KPI 6</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="bdd31a3a-2954-4544-b332-d747140922bf">
+          <KpiID>KPI 5</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="14f95694-20cb-4a9c-966f-16155f1f1fb4">
+          <KpiID>KPI 4</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="a36996c5-ef35-4468-aff8-f74f2a942960">
+          <KpiID>KPI 3</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="32e9ae0b-9524-4794-880a-a08e360a9f8d">
+          <KpiID>KPI 2</KpiID>
+        </Kpi>
+      </Kpis>
+      <DefaultMeasure>[Measures].[Total Revenue]</DefaultMeasure>
+    </Perspective>
+    <Perspective dwd:design-time-name="3cf731e8-54a6-48f5-90fb-f4f4423eb4a2">
+      <ID>Perspective 1</ID>
+      <Name>Revenue Manager</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Dimensions>
+        <Dimension dwd:design-time-name="9195ba9f-414e-40f4-9a25-630e3028eb36">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e4692fe1-b74d-4fff-a8c1-684f9e219dac">
+              <AttributeID>Date Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0a09bfc2-75ef-4f7b-bb06-d60114d20b21">
+              <AttributeID>Arrival Date Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3c70b5b1-3bfc-4cbd-97e0-d8ae7a52c347">
+              <AttributeID>Semester</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="78fed6b8-0c7e-41c1-87be-a19b2cc1eff1">
+              <AttributeID>Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="a519b5ed-e6b1-42c9-bf7d-8363b085d954">
+              <AttributeID>Arrival Date Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="33e5c5e3-74a0-4809-97ca-533fb2a7b5d5">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="c3e353f5-c977-4eec-aa74-af03bed7a4a0">
+              <AttributeID>Arrival Date Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="58520d6e-7bd9-4519-b270-05ae9c865c74">
+              <AttributeID>Date Bk</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="3f53fe68-c63f-48fc-ae98-37f16ad91937">
+              <AttributeID>Arrival Date Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="dc187ada-ff03-4f32-9c0d-44d29a5e11ab">
+              <AttributeID>Arrival Date Month Num</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="515c14cc-141b-4c38-96fc-015099d75359">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="7fed6bf0-59fc-4030-b08a-d15497100321">
+          <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d0d8c2e9-76b4-4d9f-9afa-574dab4c83d1">
+              <AttributeID>Hotel Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="b1e87eec-4311-4542-b293-77ceae6845c1">
+              <AttributeID>Total Rooms</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="93b6221a-b4e3-4164-bb98-12a85b145540">
+              <AttributeID>Hotel</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="a3743223-c1be-48b8-9ed9-57f444f29b8f">
+              <AttributeID>Hotel Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <MeasureGroups>
+        <MeasureGroup dwd:design-time-name="8fd51d1b-33e6-4138-9bb0-e7c050ae9571">
+          <MeasureGroupID>FACT RESERVATION</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="810e3c89-733e-46f2-907c-06e85e417e72">
+              <MeasureID>Adr</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="415ce0f8-5d41-49ea-89cf-870ba06a8599">
+              <MeasureID>Stays In Weekend Nights</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="e7a3746a-daef-4454-8cc4-9ec900652840">
+              <MeasureID>Stays In Week Nights</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="a8b16a5c-7922-46fe-ae54-1186dd0ebbc2">
+              <MeasureID>Total Nights</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="194ff1e8-82bf-40bb-9639-5863f22af0b1">
+              <MeasureID>Total Revenue</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="cd82679f-cbad-4a11-92fa-fb03a7252520">
+              <MeasureID>FACT RESERVATION Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+      </MeasureGroups>
+      <Calculations>
+        <Calculation dwd:design-time-name="807ab5c6-4391-4a5d-9a9b-b27229fb04eb">
+          <Name>[Measures].[ADR Moyen]</Name>
+          <Type>Member</Type>
+        </Calculation>
+      </Calculations>
+      <Kpis>
+        <Kpi dwd:design-time-name="403e0c32-c149-40ce-b6d9-ff0b85b73ad1">
+          <KpiID>KPI 1</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="702f8f8e-a87c-458b-88b9-ef6019ed82de">
+          <KpiID>KPI 2</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="222359f0-f389-4799-8e31-dca5ec2fda36">
+          <KpiID>KPI 3</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="bb7ef1bc-97b0-4f93-966a-a373fe1824fa">
+          <KpiID>KPI 4</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="59bc59ee-5d4f-4951-8c4d-2935a58f72bf">
+          <KpiID>KPI 6</KpiID>
+        </Kpi>
+      </Kpis>
+      <DefaultMeasure>[Measures].[Adr]</DefaultMeasure>
+    </Perspective>
+    <Perspective dwd:design-time-name="4e53b379-48ba-4e66-ba9b-20007d453a87">
+      <ID>Perspective 2</ID>
+      <Name>Marketing et Distribution</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Dimensions>
+        <Dimension dwd:design-time-name="7350e3c2-fdab-460d-8741-ac3a6a71a615">
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b7abbf9d-5fcf-40ac-8bbe-97565dd91445">
+              <AttributeID>Customer Profile Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0861ea82-fa05-4a8a-b693-9fd075c1c263">
+              <AttributeID>Is Repeated Guest</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6eaca883-5458-4253-8834-bc51deece31f">
+              <AttributeID>Country Name</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="ab791fb1-afcb-493f-92af-56e24151ea3b">
+              <AttributeID>Country</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="1dfae834-4904-47ab-ad9f-c77261b70e6b">
+              <AttributeID>Customer Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="484fac01-8908-4a22-a17d-016698840d54">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="8feaf974-c862-43b4-97e8-4433bb01237d">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6b82623a-035c-47bc-9df6-9d653f3027fc">
+              <AttributeID>Date Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="cbe3d525-c4e2-462e-b822-899e34c36c2b">
+              <AttributeID>Arrival Date Year</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="933a9a42-a784-4187-829e-b12a3cb2a307">
+              <AttributeID>Semester</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9c8489f8-fe27-4136-916b-52835cbc9ddf">
+              <AttributeID>Quarter</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="bb12d8a8-b1f7-40a1-9064-d22a84ed7d39">
+              <AttributeID>Arrival Date Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="23da827f-c214-4e7a-b340-e967a5a38ea6">
+              <AttributeID>Full Date</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="fd26c988-1bd7-46ff-aea5-eecab91ad199">
+              <AttributeID>Arrival Date Day Of Month</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="6937f46e-ef92-4ceb-abda-2b51d2ac7d8c">
+              <AttributeID>Date Bk</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="cd94414f-a737-433b-b40f-b7e385985ee5">
+              <AttributeID>Arrival Date Week Number</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="9338244c-ddca-47f6-b120-eb165359f4fa">
+              <AttributeID>Arrival Date Month Num</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="42e5e13b-1935-48dc-ab42-2dedbf9f330d">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+        <Dimension dwd:design-time-name="0d618d12-43cb-4c9d-a3d7-d6d1c23e2d12">
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="fca4d8a2-bb79-44b7-b223-93ec0e59a698">
+              <AttributeID>Channel Id</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="866f938c-de7a-4930-842d-2de93d94400f">
+              <AttributeID>Distribution Channel</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="30cfc761-8dd7-43da-944e-00c96cb9ea4e">
+              <AttributeID>Market Segment</AttributeID>
+            </Attribute>
+            <Attribute dwd:design-time-name="0509318e-a427-4644-ad4f-ea46194a0c65">
+              <AttributeID>Channel Bk</AttributeID>
+            </Attribute>
+          </Attributes>
+          <Hierarchies>
+            <Hierarchy dwd:design-time-name="faca7910-675d-4dca-a548-3d0181fcf7e9">
+              <HierarchyID>Hierarchy</HierarchyID>
+            </Hierarchy>
+          </Hierarchies>
+        </Dimension>
+      </Dimensions>
+      <MeasureGroups>
+        <MeasureGroup dwd:design-time-name="21742d60-3f97-4eb3-a8aa-1a6491e091c1">
+          <MeasureGroupID>FACT RESERVATION</MeasureGroupID>
+          <Measures>
+            <Measure dwd:design-time-name="05fd0f13-200c-49e0-ac1f-e7413d833d8b">
+              <MeasureID>Adr</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="fe2c2d36-6deb-4e48-a7b1-7e7014402465">
+              <MeasureID>Total Revenue</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="26e668f4-3ce1-4dbd-9ee8-beee0f71a78b">
+              <MeasureID>Is Canceled</MeasureID>
+            </Measure>
+            <Measure dwd:design-time-name="242bda4a-6a13-41df-889c-85c25f90f6ae">
+              <MeasureID>FACT RESERVATION Count</MeasureID>
+            </Measure>
+          </Measures>
+        </MeasureGroup>
+      </MeasureGroups>
+      <Kpis>
+        <Kpi dwd:design-time-name="776ccdf7-54c6-44ca-ae94-59de5f086115">
+          <KpiID>KPI</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="4b5f0d97-b5d2-45e5-ae59-6b7b8dd7e7f6">
+          <KpiID>KPI 2</KpiID>
+        </Kpi>
+        <Kpi dwd:design-time-name="e30211b5-6622-4c9a-950e-c2d3b0712e5b">
+          <KpiID>KPI 5</KpiID>
+        </Kpi>
+      </Kpis>
+      <DefaultMeasure>[Measures].[FACT RESERVATION Count]</DefaultMeasure>
+    </Perspective>
+  </Perspectives>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="345f0ab1-34f4-4c22-81f6-b4774ab49d02">
+      <ID>FACT RESERVATION</ID>
+      <Name>FACT RESERVATION</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="50fb6c95-b536-4614-a3d4-e9cb2e24bffa">
+          <ID>Adr</ID>
+          <Name>Adr</Name>
+          <Source dwd:design-time-name="0f5c230b-96c3-4366-8344-4212de8dd7af">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="ffc302cb-fad2-497b-bf32-f14361fecade">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>adr</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="c798865a-c6d3-4ba9-a965-c9e90675f82d">
+              <Language>1036</Language>
+              <Caption>Tarif Journalier Moyen</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="a5f68cc0-8f1b-45fb-b2d2-a7fdd61b2dcd">
+          <ID>Stays In Weekend Nights</ID>
+          <Name>Stays In Weekend Nights</Name>
+          <Source dwd:design-time-name="6d2689ae-e670-4111-a733-8c20e0b0fb2b">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1c123e4c-ef95-4ba9-987d-140fa5eaecf5">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>stays_in_weekend_nights</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="ba72044b-e8ca-4142-ab79-27305c014207">
+              <Language>1036</Language>
+              <Caption>Nuits Week-end</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="9de02048-29f3-4e3a-912a-fc3717f2f4c2">
+          <ID>Stays In Week Nights</ID>
+          <Name>Stays In Week Nights</Name>
+          <Source dwd:design-time-name="4366dfe0-775f-4683-9849-8333e0c30101">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="cdfb7b64-3d6d-42e9-bdbc-09719b39fa7d">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>stays_in_week_nights</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="f2fc40d5-4dbb-4da5-84eb-aadb6eb289cd">
+              <Language>1036</Language>
+              <Caption>Nuits Semaine</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="0d9347ad-80c7-407a-9078-ae5230569992">
+          <ID>Total Nights</ID>
+          <Name>Total Nights</Name>
+          <Source dwd:design-time-name="6fad947e-6d7a-4af9-a10d-e13cfd0bfde0">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="90f8d8ee-2880-4f8c-b241-04ab1fe61119">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>total_nights</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="bf9503f9-7fca-4f8e-894e-752ebb839fff">
+              <Language>1036</Language>
+              <Caption>Total Nuitées</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="33b13572-5d11-4b90-a90c-a1b198b253fa">
+          <ID>Total Revenue</ID>
+          <Name>Total Revenue</Name>
+          <Source dwd:design-time-name="26e570ad-dcf1-4fb0-8aa0-e3c9d00467de">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="040a6507-a8d1-44fc-94f4-bc010b93ee5c">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>total_revenue</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="319fd6df-4b7f-4492-ab1e-579a104c04c2">
+              <Language>1036</Language>
+              <Caption>Revenu Total</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="4d4bb8fc-4dbc-4a9a-9fac-0ce0abb45541">
+          <ID>Is Canceled</ID>
+          <Name>Is Canceled</Name>
+          <Source dwd:design-time-name="08d95b91-0ba6-44df-8100-a66e7eaa2424">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a2dda5fe-1767-45a1-b228-44b71662257a">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+              <ColumnID>is_canceled</ColumnID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="ca23c4bd-263e-4288-b7c3-ca9226f6d601">
+              <Language>1036</Language>
+              <Caption>Annulations</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+        <Measure dwd:design-time-name="ef96b49b-e211-4426-bc5a-8c6fe29ceefa">
+          <ID>FACT RESERVATION Count</ID>
+          <Name>FACT RESERVATION Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="e91bdbee-a7b9-42a3-a70c-a28fed85ec5e">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="252424a4-859d-44cf-b847-561253813bf5">
+              <TableID>dbo_FACT_RESERVATION</TableID>
+            </Source>
+          </Source>
+          <Translations>
+            <Translation dwd:design-time-name="18069c40-3b81-4b6a-a5a1-fd8e0d6a9530">
+              <Language>1036</Language>
+              <Caption>Nombre Réservations</Caption>
+            </Translation>
+          </Translations>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <EstimatedRows>119390</EstimatedRows>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="91c752a6-a2b4-4cd9-9423-18bdee6af88f">
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="65d0b148-b8e9-46c7-bd0e-4f3a8449a0fb">
+              <AttributeID>Customer Profile Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8bffed59-2a7e-4a99-8dc1-fc077bea3eb6">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a0a3cd86-3deb-4791-a2ca-1f01c7f5d937">
+                    <TableID>dbo_FACT_RESERVATION</TableID>
+                    <ColumnID>customer_profile_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="5819a21c-fabc-4566-ac9d-5fba823bb3fb">
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="dbd83d30-9dc4-40a6-8cb8-74bf5dcd8d25">
+              <AttributeID>Date Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="1c2876d5-c58b-47dc-97b0-c4d2cf2cadc8">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6f1f707b-fbc0-479f-8aeb-9e837158869d">
+                    <TableID>dbo_FACT_RESERVATION</TableID>
+                    <ColumnID>date_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="07dcfc24-d57e-4f23-972b-276f82695f9a">
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="63538be8-dac8-4f5d-8848-9ab209c499c8">
+              <AttributeID>Channel Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="34b56323-eb6c-4438-892f-9c358ba577ff">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f936d541-b5b8-43cb-b766-79c7f448bd3e">
+                    <TableID>dbo_FACT_RESERVATION</TableID>
+                    <ColumnID>channel_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3685a357-c659-4f8d-ae39-2e4a6cb81347">
+          <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b5375f7c-bc83-4f88-a1d0-64c87211c343">
+              <AttributeID>Hotel Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3c32b7ee-036e-4205-90f3-c22fb027ac59">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d78dc572-b32a-401b-b8d7-540dea8c347d">
+                    <TableID>dbo_FACT_RESERVATION</TableID>
+                    <ColumnID>hotel_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+      <AggregationDesigns />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="f05105d2-9476-4b3f-b463-a226e71780f8">
+    <DataSourceViewID>Hotel DW</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="7eac5400-18b9-456a-877b-7ddd4516db48">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE; 
+CREATE MEMBER CURRENTCUBE.[Measures].[ADR Moyen]
+ AS [Measures].[Adr] / [Measures].[FACT RESERVATION Count], 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+  <Kpis>
+    <Kpi dwd:design-time-name="a414e139-e0b5-4fba-84a2-75417c776e07">
+      <ID>KPI</ID>
+      <Name>Taux Annulation</Name>
+      <Translations>
+        <Translation dwd:design-time-name="189eef26-7e0e-4610-83b1-0769df8ec2bb">
+          <Language>1036</Language>
+          <Caption>Taux d'Annulation</Caption>
+        </Translation>
+      </Translations>
+      <Value>IIF(
+  [Measures].[FACT RESERVATION Count] = 0,
+  NULL,
+  [Measures].[Is Canceled] / [Measures].[FACT RESERVATION Count]
+)</Value>
+      <Goal>0.2</Goal>
+      <Status>IIF(
+  [Measures].[Is Canceled] / [Measures].[FACT RESERVATION Count] &lt;= 0.20,
+  1,
+  IIF(
+    [Measures].[Is Canceled] / [Measures].[FACT RESERVATION Count] &lt;= 0.35,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="22922091-f5e6-4509-a49e-b7d09a386b49">
+      <ID>KPI 1</ID>
+      <Name>ADR Moyen</Name>
+      <Translations>
+        <Translation dwd:design-time-name="8fc04040-9de8-4525-8409-8590f45e05af">
+          <Language>1036</Language>
+          <Caption>Tarif Moyen</Caption>
+        </Translation>
+      </Translations>
+      <Value>[Measures].[Adr] / [Measures].[FACT RESERVATION Count]
+</Value>
+      <Goal>100</Goal>
+      <Status>IIF(
+  [Measures].[Adr] / [Measures].[FACT RESERVATION Count] &gt;= 100,
+  1,
+  IIF(
+    [Measures].[Adr] / [Measures].[FACT RESERVATION Count] &gt;= 70,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="4fed5842-cf99-48cd-bed7-02932e4655fd">
+      <ID>KPI 2</ID>
+      <Name>Revenu Total</Name>
+      <Translations>
+        <Translation dwd:design-time-name="26c0e8fe-d70f-4b46-91ff-258684c94e8f">
+          <Language>1036</Language>
+          <Caption>Revenu Total</Caption>
+        </Translation>
+      </Translations>
+      <Value>[Measures].[Total Revenue]
+</Value>
+      <Goal>10000000  </Goal>
+      <Status>IIF(
+  [Measures].[Total Revenue] &gt;= 500000,
+  1,
+  IIF(
+    [Measures].[Total Revenue] &gt;= 300000,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="002d44c0-24ae-4a49-92d4-fb91410a8b5c">
+      <ID>KPI 3</ID>
+      <Name>Taux Occupation</Name>
+      <Translations>
+        <Translation dwd:design-time-name="241d4414-7d75-4998-991a-9d783e215585">
+          <Language>1036</Language>
+          <Caption>Taux d'Occupation</Caption>
+        </Translation>
+      </Translations>
+      <Value>IIF(
+
+  [Measures].[FACT RESERVATION Count] = 0,
+
+  NULL,
+
+  [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count]
+
+)</Value>
+      <Goal>0.75</Goal>
+      <Status>IIF(
+  [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count] &gt;= 0.75,
+  1,
+  IIF(
+    [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count] &gt;= 0.50,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="98b74e46-67ec-4a07-baeb-7064b2bf7ae6">
+      <ID>KPI 4</ID>
+      <Name>Revenu Moyen par Réservation</Name>
+      <Translations>
+        <Translation dwd:design-time-name="342827a6-0df6-44a8-a875-296473e14d21">
+          <Language>1036</Language>
+          <Caption>Revenu Moyen par Réservation</Caption>
+        </Translation>
+      </Translations>
+      <Value>IIF(
+  [Measures].[FACT RESERVATION Count] = 0,
+  NULL,
+  [Measures].[Total Revenue] / [Measures].[FACT RESERVATION Count]
+)</Value>
+      <Goal>200</Goal>
+      <Status>IIF(
+  [Measures].[Total Revenue] / [Measures].[FACT RESERVATION Count] &gt;= 200,
+  1,
+  IIF(
+    [Measures].[Total Revenue] / [Measures].[FACT RESERVATION Count] &gt;= 120,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="d1d1eff8-8a0f-4e2b-9a69-d4d6558ae58e">
+      <ID>KPI 5</ID>
+      <Name>Taux de Fidélité Client</Name>
+      <Translations>
+        <Translation dwd:design-time-name="a6c2088e-ffae-43a5-be42-eeb7099f885c">
+          <Language>1036</Language>
+          <Caption>Taux de Fidélité Client</Caption>
+        </Translation>
+      </Translations>
+      <Value>IIF(
+  [Measures].[FACT RESERVATION Count] = 0,
+  NULL,
+  (
+    [DIM CUSTOMER PROFILE].[Is Repeated Guest].&amp;[1],
+    [Measures].[FACT RESERVATION Count]
+  ) / [Measures].[FACT RESERVATION Count]
+)</Value>
+      <Goal>0.10</Goal>
+      <Status>IIF(
+  IsEmpty(
+    (
+      [DIM CUSTOMER PROFILE].[Is Repeated Guest].&amp;[1],
+      [Measures].[FACT RESERVATION Count]
+    ) / [Measures].[FACT RESERVATION Count]
+  ),
+  NULL,
+  IIF(
+    (
+      [DIM CUSTOMER PROFILE].[Is Repeated Guest].&amp;[1],
+      [Measures].[FACT RESERVATION Count]
+    ) / [Measures].[FACT RESERVATION Count] &gt;= 0.10,
+    1,
+    IIF(
+      (
+        [DIM CUSTOMER PROFILE].[Is Repeated Guest].&amp;[1],
+        [Measures].[FACT RESERVATION Count]
+      ) / [Measures].[FACT RESERVATION Count] &gt;= 0.05,
+      0, -1
+    )
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="f9936e88-090b-461d-a738-c4a63a736b60">
+      <ID>KPI 6</ID>
+      <Name>Durée Moyenne de Séjour</Name>
+      <Translations>
+        <Translation dwd:design-time-name="3811d11b-fc33-40ca-893b-4c9852c2ea16">
+          <Language>1036</Language>
+          <Caption>Durée Moyenne de Séjour</Caption>
+        </Translation>
+      </Translations>
+      <Value>IIF(
+  [Measures].[FACT RESERVATION Count] = 0,
+  NULL,
+  [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count]
+)</Value>
+      <Goal>3</Goal>
+      <Status>IIF(
+  [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count] &gt;= 3,
+  1,
+  IIF(
+    [Measures].[Total Nights] / [Measures].[FACT RESERVATION Count] &gt;= 2,
+    0, -1
+  )
+)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+  </Kpis>
+  <Actions>
+    <Action xsi:type="DrillThroughAction" dwd:design-time-name="c7dce1e0-37ae-4c3b-ba2b-39b10d751c7b">
+      <ID>Drillthrough Action</ID>
+      <Name>Detail Reservations</Name>
+      <Caption>Voir détail réservations</Caption>
+      <TargetType>Cells</TargetType>
+      <Target>MeasureGroupMeasures("FACT RESERVATION")</Target>
+      <Type>DrillThrough</Type>
+      <Columns>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="6b653ba1-8827-4022-8b59-ae5a1619cda3">
+          <MeasureID>Adr</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="cd8bd90c-85b3-4ac3-875c-aa984303c255">
+          <MeasureID>Total Nights</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="5f4e6e6b-a2a1-48b9-9c4c-a2f97b625405">
+          <MeasureID>Total Revenue</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="823961b0-8269-45d5-a804-df888edfd16a">
+          <MeasureID>Is Canceled</MeasureID>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="74a19d7c-5b81-437d-a337-b9ed470db57f">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <AttributeID>Arrival Date Month</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="bb753e65-ae73-4738-a0ed-456615c49838">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <AttributeID>Full Date</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="f6d64e04-59e1-4d8a-9f47-49284c1ba2f6">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+          <AttributeID>Hotel</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="0076bfcc-cabd-40ec-856f-3ff9073dc08a">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <AttributeID>Distribution Channel</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="a793956b-c90a-494c-a65a-590f4046b305">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <AttributeID>Market Segment</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="217849b5-8daf-4a20-9616-428b4b00359e">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <AttributeID>Is Repeated Guest</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="abc82282-290d-49a4-a95b-c5438d1607da">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <AttributeID>Country Name</AttributeID>
+          <Type>All</Type>
+        </Column>
+      </Columns>
+    </Action>
+    <Action xsi:type="DrillThroughAction" dwd:design-time-name="b2bc4315-5eba-42f6-b48f-5d63d8f4022a">
+      <ID>Drillthrough Action 1</ID>
+      <Name>marchés les plus rentables</Name>
+      <TargetType>Cells</TargetType>
+      <Target>MeasureGroupMeasures("FACT RESERVATION")</Target>
+      <Type>DrillThrough</Type>
+      <Columns>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="59645f32-b422-482b-baa7-7fdca53b2a7a">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <AttributeID>Is Repeated Guest</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="876a0518-3603-4247-a312-8b5683c14cab">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+          <AttributeID>Country Name</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="0b90d5bc-8ba2-47fc-9fa8-d50f8cfcb2c1">
+          <MeasureID>Adr</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="c9107abc-c1ba-48aa-9b4d-028696cdd488">
+          <MeasureID>Total Nights</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="c5c1f621-36dc-4c40-afcb-05c8ee028c3d">
+          <MeasureID>Total Revenue</MeasureID>
+        </Column>
+        <Column xsi:type="MeasureBinding" dwd:design-time-name="f84fac70-e366-4ac3-a2d4-7c113e046e9b">
+          <MeasureID>Is Canceled</MeasureID>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="3476a850-17ac-498b-96b5-84208143b58c">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <AttributeID>Arrival Date Year</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="6053d3c0-98e2-4200-917d-ccaea9b26315">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM DATE</CubeDimensionID>
+          <AttributeID>Arrival Date Month</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="2e5b1c28-5ebd-4540-8a29-2a0f85495d97">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+          <AttributeID>Hotel</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="3b5d2a6d-1f24-4043-9531-86ed092ab9b7">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <AttributeID>Distribution Channel</AttributeID>
+          <Type>All</Type>
+        </Column>
+        <Column xsi:type="CubeAttributeBinding" dwd:design-time-name="13b0d7af-414a-4628-8083-6386f0c536e5">
+          <CubeID>Hotel DW</CubeID>
+          <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+          <AttributeID>Market Segment</AttributeID>
+          <Type>All</Type>
+        </Column>
+      </Columns>
+    </Action>
+  </Actions>
+</Cube>

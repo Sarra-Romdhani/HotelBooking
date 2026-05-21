@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost.HotelDW"
+  DTS:DTSID="{DCDC26ED-BF53-42EC-AB23-F6F83357C0B6}"
+  DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=HotelDW;Integrated Security=True;Application Name=SSIS-HotelBooking-{DCDC26ED-BF53-42EC-AB23-F6F83357C0B6}localhost.HotelDW;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

@@ -1,0 +1,248 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="cecd4502-4d26-4a35-97fa-c47596e96b22" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Hotel DW</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>FACT RESERVATION</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="da4612b2-10e6-460d-b8cc-e0029e84d193">
+          <ID>FACT RESERVATION</ID>
+          <Name>FACT RESERVATION</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="441438b7-99ba-44d7-a8d1-728afa47d73b">
+            <DataSourceViewID>Hotel DW</DataSourceViewID>
+            <TableID>dbo_FACT_RESERVATION</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+          <EstimatedRows>119390</EstimatedRows>
+          <AggregationDesignID>AggregationDesign</AggregationDesignID>
+        </Partition>
+      </Partitions>
+      <AggregationDesigns>
+        <AggregationDesign>
+          <ID>AggregationDesign</ID>
+          <Name>AggregationDesign</Name>
+          <CreatedTimestamp>2026-05-08T19:32:53.33Z</CreatedTimestamp>
+          <LastSchemaUpdate>2026-05-08T19:32:53.33Z</LastSchemaUpdate>
+          <EstimatedRows>119390</EstimatedRows>
+          <Dimensions>
+            <Dimension>
+              <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Customer Profile Id</AttributeID>
+                  <EstimatedCount>221</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Is Repeated Guest</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Country Name</AttributeID>
+                  <EstimatedCount>106</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Country</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Customer Bk</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>DIM DATE</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Date Id</AttributeID>
+                  <EstimatedCount>793</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Arrival Date Year</AttributeID>
+                  <EstimatedCount>3</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Semester</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Quarter</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Arrival Date Month</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Full Date</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Arrival Date Day Of Month</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Date Bk</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Arrival Date Week Number</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Arrival Date Month Num</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Channel Id</AttributeID>
+                  <EstimatedCount>26</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Distribution Channel</AttributeID>
+                  <EstimatedCount>5</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Market Segment</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Channel Bk</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+            <Dimension>
+              <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+              <Attributes>
+                <Attribute>
+                  <AttributeID>Hotel Id</AttributeID>
+                  <EstimatedCount>4</EstimatedCount>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Total Rooms</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hotel</AttributeID>
+                </Attribute>
+                <Attribute>
+                  <AttributeID>Hotel Bk</AttributeID>
+                </Attribute>
+              </Attributes>
+            </Dimension>
+          </Dimensions>
+          <Aggregations>
+            <Aggregation>
+              <ID>Aggregation 0</ID>
+              <Name>Aggregation 0</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM DATE</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Arrival Date Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Channel Id</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Hotel Id</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 1</ID>
+              <Name>Aggregation 1</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Customer Profile Id</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM DATE</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 2</ID>
+              <Name>Aggregation 2</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM DATE</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Arrival Date Year</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+            <Aggregation>
+              <ID>Aggregation 3</ID>
+              <Name>Aggregation 3</Name>
+              <Dimensions>
+                <Dimension>
+                  <CubeDimensionID>DIM CUSTOMER PROFILE</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Country Name</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM DATE</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM CHANNEL</CubeDimensionID>
+                </Dimension>
+                <Dimension>
+                  <CubeDimensionID>DIM HOTEL</CubeDimensionID>
+                  <Attributes>
+                    <Attribute>
+                      <AttributeID>Hotel Id</AttributeID>
+                    </Attribute>
+                  </Attributes>
+                </Dimension>
+              </Dimensions>
+            </Aggregation>
+          </Aggregations>
+        </AggregationDesign>
+      </AggregationDesigns>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>

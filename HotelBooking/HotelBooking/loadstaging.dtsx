@@ -1,0 +1,2350 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="4/4/2026 8:53:37 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="F35"
+  DTS:CreatorName="F35\sarra"
+  DTS:DTSID="{17C48F0F-1E73-41BC-A135-C197A3B06B57}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="13.0.2165.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="loadstaging"
+  DTS:PackageType="5"
+  DTS:VersionBuild="16"
+  DTS:VersionGUID="{3CC756D0-C347-4B6E-9557-066EFFA7CA17}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{E9C78355-87CA-4986-A291-5A956E9D141D}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\Users\sarra\OneDrive\Bureau\nesrine\Olap\hotel_bookings.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="hotel"
+              DTS:DTSID="{9D03A785-0709-42D1-9D6B-4AEC0A8ACD09}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_canceled"
+              DTS:DTSID="{66E2700D-5FFB-4FB2-AE98-9FCD9B6B75CE}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="lead_time"
+              DTS:DTSID="{79856BBC-B5BC-4A38-A597-49E10A1ED765}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_year"
+              DTS:DTSID="{67F6718C-9D4D-4D0D-A0DC-7BA62090710D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_month"
+              DTS:DTSID="{E93DBD69-0F94-4CDF-91C9-A2257DE3BCBB}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_week_number"
+              DTS:DTSID="{23F704EC-A227-4A62-A38D-8F27C30DDEF3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_day_of_month"
+              DTS:DTSID="{C93089AC-ED1F-47D3-A178-0D78411D5760}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="stays_in_weekend_nights"
+              DTS:DTSID="{C77F5FF6-ED6C-4D78-928A-9D58CBD76DAA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="stays_in_week_nights"
+              DTS:DTSID="{8CFF39BF-E96C-4598-97D1-44B4D224C886}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="adults"
+              DTS:DTSID="{F6F43399-30D2-47D3-BE87-3390AE44F8DC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="children"
+              DTS:DTSID="{D3F2BD43-FFEC-4822-9F44-14679F4F5DB3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="babies"
+              DTS:DTSID="{E241A71E-8B61-4B10-BC02-6408EEE92960}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="meal"
+              DTS:DTSID="{FD7489F1-B03F-488A-9AD4-8D3E23A1259D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="country"
+              DTS:DTSID="{44F9EBD0-085E-4808-BAF8-A1A9ABE798A3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="market_segment"
+              DTS:DTSID="{94C6F58E-67EC-455B-A415-A5A40F133A51}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="distribution_channel"
+              DTS:DTSID="{7914B189-F893-44A4-97F4-1291D0CD8933}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_repeated_guest"
+              DTS:DTSID="{5D37E162-D373-4CFC-8DC7-B8279E398BA8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="previous_cancellations"
+              DTS:DTSID="{D889E828-7EB1-4156-A6A2-84948942E4DC}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="previous_bookings_not_canceled"
+              DTS:DTSID="{E499F97F-C1E4-4AA1-8E71-10851D0B5060}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reserved_room_type"
+              DTS:DTSID="{8F813147-9E49-4D19-8101-91EE8C77DE3F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="assigned_room_type"
+              DTS:DTSID="{241CA7E6-C081-4E81-B988-7D794E84F5F8}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="booking_changes"
+              DTS:DTSID="{9302D1C8-D6EA-4249-9BD0-A346618A0E28}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="deposit_type"
+              DTS:DTSID="{B6791D56-FCD2-4AD0-8C8D-6877244644B0}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="agent"
+              DTS:DTSID="{DABA52A9-90AC-4976-A2F0-B1D546731F1D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="company"
+              DTS:DTSID="{DDE8B7EE-7BDE-43F7-A197-9F52A1F7A8D2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="days_in_waiting_list"
+              DTS:DTSID="{2440D28C-13E9-46BA-B72E-185C56995D7C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="customer_type"
+              DTS:DTSID="{6E6370F1-4B77-4A11-A5AA-092EA5E4C1ED}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="adr"
+              DTS:DTSID="{B40B0CBA-96D4-4759-B9B7-AA0A9CAE6022}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="required_car_parking_spaces"
+              DTS:DTSID="{B9344D57-9243-40E3-BD43-05F3F1A072BA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="total_of_special_requests"
+              DTS:DTSID="{8606AFE8-0F52-4799-BEBB-588739F47EE2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reservation_status"
+              DTS:DTSID="{0959844A-C478-4A0A-ADB4-9BE560971002}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reservation_status_date"
+              DTS:DTSID="{8B3659F1-6B2E-4BA9-9FE3-01F31B1579B2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="total_rooms"
+              DTS:DTSID="{0A36671F-397E-4A2B-B758-4F3D38B32505}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{668D5DB3-8172-4408-873A-801EFEBACAF7}"
+      DTS:ObjectName="Flat File Connection Manager 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\Users\sarra\OneDrive\Bureau\nesrine\Olap\hotel_bookings.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="hotel"
+              DTS:DTSID="{17AE22D1-79CA-4346-A215-2919D7C13E79}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_canceled"
+              DTS:DTSID="{D1B05C14-D424-4D7C-9EC0-91EB6413F159}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="lead_time"
+              DTS:DTSID="{A2CD89A2-B669-406A-AC42-1E3E812D32F1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_year"
+              DTS:DTSID="{C94A0A61-A5DC-4722-B744-7F8A9D0819D9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_month"
+              DTS:DTSID="{DD4D3DF0-9167-4DE0-857C-ACE5016B23F5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_week_number"
+              DTS:DTSID="{DBF88CC0-9997-4847-A15B-C6C572BA59A5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="arrival_date_day_of_month"
+              DTS:DTSID="{CEA74D9F-6E54-4BCA-890A-E9CBDB93496B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="stays_in_weekend_nights"
+              DTS:DTSID="{31A40D0C-7AD7-49BD-827E-A3792A4F0825}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="stays_in_week_nights"
+              DTS:DTSID="{42A84EB8-9417-4C77-B757-CE599A2E26B4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="adults"
+              DTS:DTSID="{F5BEF1F0-820A-4E70-958D-DD752044ECB6}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="children"
+              DTS:DTSID="{0707D16F-2F2B-41FE-A585-D920B9A4B8A2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="babies"
+              DTS:DTSID="{3BA98F98-D302-4737-B651-C32062F20706}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="meal"
+              DTS:DTSID="{5B5FAE02-FCC3-4505-A544-B2D89C6A2154}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="country"
+              DTS:DTSID="{B69B56DB-02D9-4B28-A76B-BF4673528C3B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="market_segment"
+              DTS:DTSID="{181931EA-2F1F-401B-A4D5-FF5C1436A00E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="distribution_channel"
+              DTS:DTSID="{D91583FE-0628-4876-AEE7-DF8F6757E716}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="is_repeated_guest"
+              DTS:DTSID="{B1304FD6-205C-44D7-8E1A-B7539A784409}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="previous_cancellations"
+              DTS:DTSID="{26B9A8A6-383E-45D5-9B88-185960D2BDC9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="previous_bookings_not_canceled"
+              DTS:DTSID="{532C9ECC-7C9F-4C07-AF9F-5D7D481A029F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reserved_room_type"
+              DTS:DTSID="{BCBE2D13-F707-4E4D-9BE5-A3F32AF29BF4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="assigned_room_type"
+              DTS:DTSID="{283C4F4B-F9B0-4AE6-891B-BF8AC6D4E302}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="booking_changes"
+              DTS:DTSID="{7E7C4C26-DA12-4524-8D2A-84BB4D8BC26C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="deposit_type"
+              DTS:DTSID="{076D68F3-0B46-4BA1-B674-FC5124540481}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="agent"
+              DTS:DTSID="{850B890E-2C4E-444C-B21A-1179E37CA18A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="company"
+              DTS:DTSID="{946ED076-8FDE-4E29-AA75-E32E2424B998}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="days_in_waiting_list"
+              DTS:DTSID="{447FDBCD-2F36-41B8-BABD-07BC7CE43BD3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="customer_type"
+              DTS:DTSID="{468F766C-B164-44BC-8DE8-8DCB14F636D4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="adr"
+              DTS:DTSID="{2680F777-3B76-4004-9E2E-244A9971A87E}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="required_car_parking_spaces"
+              DTS:DTSID="{551429D5-6641-43C6-B00E-2A273250ACCF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="total_of_special_requests"
+              DTS:DTSID="{140B8644-6D3C-4DC9-9212-34284A39B2A3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reservation_status"
+              DTS:DTSID="{F33DF404-0C6C-41C4-9F05-D110D1BD9993}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="reservation_status_date"
+              DTS:DTSID="{1325D305-3A8C-45BD-83C2-A131DB485A0B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="129"
+              DTS:TextQualified="True"
+              DTS:ObjectName="total_rooms"
+              DTS:DTSID="{F3CCBA42-F63B-4720-BB11-0C2DE32FBC25}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost.HotelStaging]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{1E1A5C92-DC72-4953-9959-5220CFB403D4}"
+      DTS:ObjectName="localhost.HotelStaging">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=localhost;Initial Catalog=HotelStaging;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Load CSV to Staging"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{0DCD3B62-6677-45A1-97AF-3A49C7C30F8D}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Load CSV to Staging"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\Load CSV to Staging\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1033"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load CSV to Staging\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[hotel]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[hotel]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[hotel]"
+                      name="hotel"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_canceled]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_canceled]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_canceled]"
+                      name="is_canceled"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[lead_time]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[lead_time]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[lead_time]"
+                      name="lead_time"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_year]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_year]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_year]"
+                      name="arrival_date_year"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_month]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_month]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_month]"
+                      name="arrival_date_month"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_week_number]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_week_number]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_week_number]"
+                      name="arrival_date_week_number"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_day_of_month]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_day_of_month]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_day_of_month]"
+                      name="arrival_date_day_of_month"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_weekend_nights]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[stays_in_weekend_nights]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_weekend_nights]"
+                      name="stays_in_weekend_nights"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_week_nights]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[stays_in_week_nights]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_week_nights]"
+                      name="stays_in_week_nights"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adults]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[adults]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adults]"
+                      name="adults"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[children]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[children]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[children]"
+                      name="children"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[babies]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[babies]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[babies]"
+                      name="babies"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[meal]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[meal]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[meal]"
+                      name="meal"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[market_segment]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[market_segment]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[market_segment]"
+                      name="market_segment"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[distribution_channel]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[distribution_channel]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[distribution_channel]"
+                      name="distribution_channel"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_repeated_guest]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_repeated_guest]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_repeated_guest]"
+                      name="is_repeated_guest"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_cancellations]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[previous_cancellations]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_cancellations]"
+                      name="previous_cancellations"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_bookings_not_canceled]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[previous_bookings_not_canceled]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_bookings_not_canceled]"
+                      name="previous_bookings_not_canceled"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reserved_room_type]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reserved_room_type]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reserved_room_type]"
+                      name="reserved_room_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[assigned_room_type]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[assigned_room_type]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[assigned_room_type]"
+                      name="assigned_room_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[booking_changes]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[booking_changes]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[booking_changes]"
+                      name="booking_changes"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[deposit_type]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[deposit_type]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[deposit_type]"
+                      name="deposit_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[agent]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[agent]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[agent]"
+                      name="agent"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[company]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[company]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[company]"
+                      name="company"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[days_in_waiting_list]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[days_in_waiting_list]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[days_in_waiting_list]"
+                      name="days_in_waiting_list"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[customer_type]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_type]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[customer_type]"
+                      name="customer_type"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adr]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[adr]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adr]"
+                      name="adr"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[required_car_parking_spaces]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[required_car_parking_spaces]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[required_car_parking_spaces]"
+                      name="required_car_parking_spaces"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_of_special_requests]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[total_of_special_requests]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_of_special_requests]"
+                      name="total_of_special_requests"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reservation_status]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status]"
+                      name="reservation_status"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status_date]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reservation_status_date]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status_date]"
+                      name="reservation_status_date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_rooms]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[total_rooms]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_rooms]"
+                      name="total_rooms"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[country]"
+                      codePage="1252"
+                      dataType="str"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[country]"
+                      length="50"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[country]"
+                      name="country"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[hotel]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="hotel" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_canceled]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="is_canceled" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[lead_time]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="lead_time" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_year]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="arrival_date_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_month]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="arrival_date_month" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_week_number]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="arrival_date_week_number" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[arrival_date_day_of_month]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="arrival_date_day_of_month" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[stays_in_weekend_nights]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="stays_in_weekend_nights" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[stays_in_week_nights]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="stays_in_week_nights" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[adults]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="adults" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[children]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="children" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[babies]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="babies" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[meal]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="meal" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[country]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="country" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[market_segment]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="market_segment" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[distribution_channel]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="distribution_channel" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[is_repeated_guest]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="is_repeated_guest" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[previous_cancellations]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="previous_cancellations" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[previous_bookings_not_canceled]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="previous_bookings_not_canceled" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reserved_room_type]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="reserved_room_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[assigned_room_type]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="assigned_room_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[booking_changes]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="booking_changes" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[deposit_type]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="deposit_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[agent]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="agent" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[company]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="company" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[days_in_waiting_list]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="days_in_waiting_list" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[customer_type]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="customer_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[adr]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="adr" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[required_car_parking_spaces]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="required_car_parking_spaces" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[total_of_special_requests]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="total_of_special_requests" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reservation_status]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="reservation_status" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[reservation_status_date]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="reservation_status_date" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[total_rooms]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="total_rooms" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="1252"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\Load CSV to Staging\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[STG_HotelBookings]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1252</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\Load CSV to Staging\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost.HotelStaging]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost.HotelStaging]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[hotel]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="hotel"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[hotel]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[hotel]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[is_canceled]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="is_canceled"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[is_canceled]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_canceled]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[lead_time]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="lead_time"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[lead_time]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[lead_time]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[arrival_date_year]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="arrival_date_year"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_year]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_year]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[arrival_date_month]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="arrival_date_month"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_month]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_month]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[arrival_date_week_number]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="arrival_date_week_number"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_week_number]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_week_number]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[arrival_date_day_of_month]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="arrival_date_day_of_month"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_day_of_month]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[arrival_date_day_of_month]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[stays_in_weekend_nights]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="stays_in_weekend_nights"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[stays_in_weekend_nights]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_weekend_nights]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[stays_in_week_nights]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="stays_in_week_nights"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[stays_in_week_nights]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[stays_in_week_nights]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[adults]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="adults"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[adults]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adults]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[children]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="children"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[children]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[children]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[babies]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="babies"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[babies]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[babies]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[meal]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="meal"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[meal]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[meal]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[market_segment]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="market_segment"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[market_segment]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[market_segment]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[distribution_channel]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="distribution_channel"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[distribution_channel]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[distribution_channel]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[is_repeated_guest]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="is_repeated_guest"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[is_repeated_guest]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[is_repeated_guest]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[previous_cancellations]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="previous_cancellations"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[previous_cancellations]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_cancellations]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[previous_bookings_not_canceled]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="previous_bookings_not_canceled"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[previous_bookings_not_canceled]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[previous_bookings_not_canceled]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[reserved_room_type]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="reserved_room_type"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reserved_room_type]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reserved_room_type]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[assigned_room_type]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="assigned_room_type"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[assigned_room_type]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[assigned_room_type]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[booking_changes]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="booking_changes"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[booking_changes]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[booking_changes]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[deposit_type]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="deposit_type"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[deposit_type]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[deposit_type]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[agent]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="agent"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[agent]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[agent]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[company]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="company"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[company]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[company]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[days_in_waiting_list]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="days_in_waiting_list"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[days_in_waiting_list]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[days_in_waiting_list]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[customer_type]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="customer_type"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[customer_type]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[customer_type]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[adr]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="adr"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[adr]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[adr]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[required_car_parking_spaces]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="required_car_parking_spaces"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[required_car_parking_spaces]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[required_car_parking_spaces]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[total_of_special_requests]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="total_of_special_requests"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_of_special_requests]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_of_special_requests]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[reservation_status]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="reservation_status"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reservation_status]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[reservation_status_date]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="reservation_status_date"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reservation_status_date]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[reservation_status_date]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[total_rooms]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="total_rooms"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_rooms]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[total_rooms]" />
+                    <inputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[country]"
+                      cachedCodepage="1252"
+                      cachedDataType="str"
+                      cachedLength="50"
+                      cachedName="country"
+                      externalMetadataColumnId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[country]"
+                      lineageId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output].Columns[country]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[hotel]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="hotel" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[is_canceled]"
+                      dataType="i4"
+                      name="is_canceled" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[lead_time]"
+                      dataType="i4"
+                      name="lead_time" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_year]"
+                      dataType="i4"
+                      name="arrival_date_year" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_month]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="arrival_date_month" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_week_number]"
+                      dataType="i4"
+                      name="arrival_date_week_number" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[arrival_date_day_of_month]"
+                      dataType="i4"
+                      name="arrival_date_day_of_month" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[stays_in_weekend_nights]"
+                      dataType="i4"
+                      name="stays_in_weekend_nights" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[stays_in_week_nights]"
+                      dataType="i4"
+                      name="stays_in_week_nights" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[adults]"
+                      dataType="i4"
+                      name="adults" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[children]"
+                      dataType="wstr"
+                      length="10"
+                      name="children" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[babies]"
+                      dataType="i4"
+                      name="babies" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[meal]"
+                      dataType="wstr"
+                      length="20"
+                      name="meal" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[country]"
+                      codePage="1252"
+                      dataType="str"
+                      length="10"
+                      name="country" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[market_segment]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="market_segment" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[distribution_channel]"
+                      codePage="1252"
+                      dataType="str"
+                      length="50"
+                      name="distribution_channel" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[is_repeated_guest]"
+                      dataType="i4"
+                      name="is_repeated_guest" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[previous_cancellations]"
+                      dataType="i4"
+                      name="previous_cancellations" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[previous_bookings_not_canceled]"
+                      dataType="i4"
+                      name="previous_bookings_not_canceled" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reserved_room_type]"
+                      dataType="wstr"
+                      length="10"
+                      name="reserved_room_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[assigned_room_type]"
+                      dataType="wstr"
+                      length="10"
+                      name="assigned_room_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[booking_changes]"
+                      dataType="i4"
+                      name="booking_changes" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[deposit_type]"
+                      dataType="wstr"
+                      length="20"
+                      name="deposit_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[agent]"
+                      dataType="wstr"
+                      length="50"
+                      name="agent" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[company]"
+                      dataType="wstr"
+                      length="50"
+                      name="company" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[days_in_waiting_list]"
+                      dataType="i4"
+                      name="days_in_waiting_list" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[customer_type]"
+                      dataType="wstr"
+                      length="20"
+                      name="customer_type" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[adr]"
+                      dataType="numeric"
+                      name="adr"
+                      precision="10"
+                      scale="2" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[required_car_parking_spaces]"
+                      dataType="i4"
+                      name="required_car_parking_spaces" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_of_special_requests]"
+                      dataType="i4"
+                      name="total_of_special_requests" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reservation_status]"
+                      dataType="wstr"
+                      length="20"
+                      name="reservation_status" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[reservation_status_date]"
+                      dataType="wstr"
+                      length="20"
+                      name="reservation_status_date" />
+                    <externalMetadataColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[total_rooms]"
+                      dataType="i4"
+                      name="total_rooms" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\Load CSV to Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\Load CSV to Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\Load CSV to Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\Load CSV to Staging\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\Load CSV to Staging.Paths[Flat File Source Output]"
+              endId="Package\Load CSV to Staging\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Flat File Source Output"
+              startId="Package\Load CSV to Staging\Flat File Source.Outputs[Flat File Source Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
+      DTS:refId="Package\Truncate STG_HotelBookings"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Execute SQL Task"
+      DTS:DTSID="{46EAA7C9-278D-465F-A42D-A31F25B09150}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Truncate STG_HotelBookings"
+      DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2016; © 2015 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{1E1A5C92-DC72-4953-9959-5220CFB403D4}"
+          SQLTask:SqlStatementSource="TRUNCATE TABLE dbo.STG_HotelBookings;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:PrecedenceConstraints>
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint]"
+      DTS:CreationName=""
+      DTS:DTSID="{BC20079C-CF64-4243-BF0F-F77B91B19143}"
+      DTS:From="Package\Truncate STG_HotelBookings"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint"
+      DTS:To="Package\Load CSV to Staging" />
+  </DTS:PrecedenceConstraints>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="174.4,41.6"
+          Id="Package\Load CSV to Staging"
+          TopLeft="90.8571444044308,127.247060608121" />
+        <NodeLayout
+          Size="215.2,41.6"
+          Id="Package\Truncate STG_HotelBookings"
+          TopLeft="96.0000016348703,34.2588240098788" />
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint]"
+          TopLeft="203.60000163487,75.8588240098788">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-25.5428572304395,51.3882365982425"
+              Start="0,0"
+              End="-25.5428572304395,43.8882365982425">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.6941182991213" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.6941182991213"
+                    Point2="0,25.6941182991213"
+                    Point3="-4,25.6941182991213" />
+                  <mssgle:LineSegment
+                    End="-21.5428572304395,25.6941182991213" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-21.5428572304395,25.6941182991213"
+                    Point2="-25.5428572304395,25.6941182991213"
+                    Point3="-25.5428572304395,29.6941182991213" />
+                  <mssgle:LineSegment
+                    End="-25.5428572304395,43.8882365982425" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Load CSV to Staging">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\Load CSV to Staging\Flat File Source"
+          TopLeft="218.285718003098,60.56470673175" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Load CSV to Staging\OLE DB Destination"
+          TopLeft="186.857146039301,203.105885201425" />
+        <EdgeLayout
+          Id="Package\Load CSV to Staging.Paths[Flat File Source Output]"
+          TopLeft="293.485718003098,102.16470673175">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-21.4285719637965,100.941178469675"
+              Start="0,0"
+              End="-21.4285719637965,93.4411784696746">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,46.4705892348373" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,46.4705892348373"
+                    Point2="0,50.4705892348373"
+                    Point3="-4,50.4705892348373" />
+                  <mssgle:LineSegment
+                    End="-17.4285719637965,50.4705892348373" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-17.4285719637965,50.4705892348373"
+                    Point2="-21.4285719637965,50.4705892348373"
+                    Point3="-21.4285719637965,54.4705892348373" />
+                  <mssgle:LineSegment
+                    End="-21.4285719637965,93.4411784696746" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Load CSV to Staging\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

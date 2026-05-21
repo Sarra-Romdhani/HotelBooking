@@ -1,0 +1,352 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="3414f1c3-a536-48d1-a075-aecdef03e8ae" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Hotel DW</ID>
+  <Name>Hotel DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout>
+              <dds>
+                <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="10" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-7495" scrolltop="5251" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="19812" y="17251" backcolor="16777215" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+                  <font>
+                    <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+                  </font>
+                  <mouseicon>
+                    <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+                  </mouseicon>
+                </diagram>
+                <layoutmanager>
+                  <ddsxmlobj />
+                </layoutmanager>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_CUSTOMER_PROFILE" left="538" top="7387" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3704" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000c0000780e00006b0a0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DIM_CUSTOMER_PROFILE" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_HOTEL" left="-5303" top="12689" logicalid="2" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000c0000b80b00003b0d0000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DIM_HOTEL" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_DATE" left="20" top="19320" logicalid="3" controlid="3" masterid="0" hint1="0" hint2="0" width="4741" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000c00008512000072110000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DIM_DATE" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="DIM_CHANNEL" left="7045" top="13533" logicalid="4" controlid="4" masterid="0" hint1="0" hint2="0" width="3768" height="2307" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000c0000b80e000003090000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_DIM_CHANNEL" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge.3" tooltip="FACT_RESERVATION" left="136" top="12454" logicalid="5" controlid="5" masterid="0" hint1="0" hint2="0" width="4509" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobjectstreaminitwrapper binary="000c00009d11000072110000" />
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dbo_FACT_RESERVATION" vartype="8" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <shape groupshapeid="0" groupnode="0" />
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline" left="1991" top="9555" logicalid="6" controlid="6" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FACT_customer_profile_id]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="5" sourceattachpoint="7" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="2390" y="10054" />
+                    <point x="2390" y="12454" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline" left="1991" top="16620" logicalid="7" controlid="7" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FACT_Date]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="5" sourceattachpoint="8" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="2390" y="19320" />
+                    <point x="2390" y="16920" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline" left="4345" top="14287" logicalid="8" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FK_FACT_Channel]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="5" sourceattachpoint="16" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="7045" y="14686" />
+                    <point x="5845" y="14686" />
+                    <point x="5845" y="14687" />
+                    <point x="4645" y="14687" />
+                  </connector>
+                </ddscontrol>
+                <ddscontrol controlprogid="MSDDS.Polyline" left="-2603" top="12737" logicalid="9" controlid="9" masterid="0" hint1="0" hint2="0" width="3039" height="945" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+                  <control>
+                    <ddsxmlobj>
+                      <polyline endtypedst="6" endtypesrc="3" usercolor="0" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+                    </ddsxmlobj>
+                  </control>
+                  <layoutobject>
+                    <ddsxmlobj>
+                      <property name="LogicalObject" value="dataSet.Relations[FACT_RESERVATION-DIM_HOTEL]" vartype="8" />
+                      <property name="Virtual" value="0" vartype="11" />
+                      <property name="VisibleAP" value="0" vartype="3" />
+                    </ddsxmlobj>
+                  </layoutobject>
+                  <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="5" sourceattachpoint="11" destattachpoint="14" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+                    <point x="-2303" y="13282" />
+                    <point x="-351" y="13282" />
+                    <point x="-351" y="13037" />
+                    <point x="136" y="13037" />
+                  </connector>
+                </ddscontrol>
+              </dds>
+</DiagramLayout>
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>-7495</DiagramViewPortLeft>
+            <DiagramViewPortTop>5251</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>75</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Hotel DW</DataSourceID>
+  <Schema>
+    <xs:schema id="Hotel_x0020_DW" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Hotel_x0020_DW" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="943058cc-c835-4c34-b38c-8240b741c9ab">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="dbo_DIM_CUSTOMER_PROFILE" msprop:design-time-name="a88d4410-ef6c-418c-a812-a72d623311ce" msprop:FriendlyName="DIM_CUSTOMER_PROFILE" msprop:DbSchemaName="dbo" msprop:DbTableName="DIM_CUSTOMER_PROFILE" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="customer_profile_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="f5f4999a-9a3f-4700-a59d-a15756235fc9" msprop:DbColumnName="customer_profile_id" msprop:FriendlyName="customer_profile_id" type="xs:int" />
+                  <xs:element name="country" msprop:design-time-name="40cfe115-d02b-4358-948a-a454317bcc98" msprop:DbColumnName="country" msprop:FriendlyName="country">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="country_name" msprop:design-time-name="3e7d9086-f64e-4c53-8339-10c0ecf6fdb7" msprop:DbColumnName="country_name" msprop:FriendlyName="country_name">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="is_repeated_guest" msprop:design-time-name="d3c142ae-acd4-46be-8d51-956afac7f48d" msprop:DbColumnName="is_repeated_guest" msprop:FriendlyName="is_repeated_guest" type="xs:unsignedByte" />
+                  <xs:element name="customer_bk" msprop:design-time-name="94ec58a8-6666-4e0a-9337-31a43186bd20" msprop:DbColumnName="customer_bk" msprop:FriendlyName="customer_bk">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_HOTEL" msprop:design-time-name="80d63a23-18af-47b2-ac41-d0e869a46c99" msprop:FriendlyName="DIM_HOTEL" msprop:DbSchemaName="dbo" msprop:DbTableName="DIM_HOTEL" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="hotel_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="9958a199-0fd8-4bcf-88c9-3e556d6f9f80" msprop:DbColumnName="hotel_id" msprop:FriendlyName="hotel_id" type="xs:int" />
+                  <xs:element name="hotel" msprop:design-time-name="a7211e5e-4c21-4987-af77-75653b3e5234" msprop:DbColumnName="hotel" msprop:FriendlyName="hotel" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="total_rooms" msprop:design-time-name="7f1ee47f-2065-4ac2-81b5-6b04fb752c1a" msprop:DbColumnName="total_rooms" msprop:FriendlyName="total_rooms" type="xs:int" minOccurs="0" />
+                  <xs:element name="start_date" msprop:design-time-name="2b6812e2-3deb-400b-b3de-12f979ecf0bd" msprop:DbColumnName="start_date" msprop:FriendlyName="start_date" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="end_date" msprop:design-time-name="e4417914-7a02-4bff-afa4-a7d4dd668674" msprop:DbColumnName="end_date" msprop:FriendlyName="end_date" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="is_current" msprop:design-time-name="241c82d7-df63-4b18-a898-8fb82e2f7fc0" msprop:DbColumnName="is_current" msprop:FriendlyName="is_current" type="xs:int" minOccurs="0" />
+                  <xs:element name="hotel_bk" msprop:design-time-name="1de7d3b7-5dbe-4b93-b008-1a6a09e0470d" msprop:DbColumnName="hotel_bk" msprop:FriendlyName="hotel_bk">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_DATE" msprop:design-time-name="4f655012-38a7-4e62-b678-6a616099105f" msprop:FriendlyName="DIM_DATE" msprop:DbSchemaName="dbo" msprop:DbTableName="DIM_DATE" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="date_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="6d537e68-58da-4137-ac33-0cc2159f8d19" msprop:DbColumnName="date_id" msprop:FriendlyName="date_id" type="xs:int" />
+                  <xs:element name="arrival_date_year" msprop:design-time-name="030132a3-caaa-4883-b18b-a6217d7db346" msprop:DbColumnName="arrival_date_year" msprop:FriendlyName="arrival_date_year" type="xs:int" />
+                  <xs:element name="arrival_date_month" msprop:design-time-name="a97a3ff6-4432-47fb-8fc4-588874e0975b" msprop:DbColumnName="arrival_date_month" msprop:FriendlyName="arrival_date_month" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="arrival_date_month_num" msprop:design-time-name="20059d48-ef13-4fc7-9718-12ba9164d13f" msprop:DbColumnName="arrival_date_month_num" msprop:FriendlyName="arrival_date_month_num" type="xs:int" />
+                  <xs:element name="arrival_date_week_number" msprop:design-time-name="1687db0d-0108-4a5b-b744-c6b488dcef92" msprop:DbColumnName="arrival_date_week_number" msprop:FriendlyName="arrival_date_week_number" type="xs:int" minOccurs="0" />
+                  <xs:element name="arrival_date_day_of_month" msprop:design-time-name="15399ceb-c6c4-4196-86f0-09d488d3c5c4" msprop:DbColumnName="arrival_date_day_of_month" msprop:FriendlyName="arrival_date_day_of_month" type="xs:int" />
+                  <xs:element name="full_date" msprop:design-time-name="e2b06c51-da4d-4479-950f-cb5520b49eb1" msprop:DbColumnName="full_date" msprop:FriendlyName="full_date" type="xs:dateTime" minOccurs="0" />
+                  <xs:element name="quarter" msprop:design-time-name="299e5914-9efd-4ada-9efb-272034d32cee" msprop:DbColumnName="quarter" msprop:FriendlyName="quarter" type="xs:int" minOccurs="0" />
+                  <xs:element name="semester" msprop:design-time-name="028e258e-366c-4030-a517-6125677ae4be" msprop:DbColumnName="semester" msprop:FriendlyName="semester" type="xs:int" minOccurs="0" />
+                  <xs:element name="date_bk" msprop:design-time-name="ded80192-9ccd-402e-8f53-c1673cc86345" msprop:DbColumnName="date_bk" msprop:FriendlyName="date_bk" type="xs:dateTime" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_DIM_CHANNEL" msprop:design-time-name="76992060-da99-47c7-8d7a-e12cf9fc8de1" msprop:FriendlyName="DIM_CHANNEL" msprop:DbSchemaName="dbo" msprop:DbTableName="DIM_CHANNEL" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="channel_id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:design-time-name="5a67b0ec-2d72-4dfb-a1be-a17291fe055c" msprop:DbColumnName="channel_id" msprop:FriendlyName="channel_id" type="xs:int" />
+                  <xs:element name="distribution_channel" msprop:design-time-name="bf3159b2-813f-4b42-9d41-73572a2f3d21" msprop:DbColumnName="distribution_channel" msprop:FriendlyName="distribution_channel" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="market_segment" msprop:design-time-name="fbe97ac9-937b-4f80-a9f8-75da73497dde" msprop:DbColumnName="market_segment" msprop:FriendlyName="market_segment" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="50" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="channel_bk" msprop:design-time-name="b6c27c80-bbdd-4b43-b6f7-62bc619bd511" msprop:DbColumnName="channel_bk" msprop:FriendlyName="channel_bk">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="100" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="dbo_FACT_RESERVATION" msprop:design-time-name="17891031-bb08-479f-8dc2-206edeb5cddb" msprop:FriendlyName="FACT_RESERVATION" msprop:DbSchemaName="dbo" msprop:DbTableName="FACT_RESERVATION" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="hotel_id" msprop:design-time-name="bbd992a6-4e66-4f13-867e-808fc5b36d8d" msprop:DbColumnName="hotel_id" msprop:FriendlyName="hotel_id" type="xs:int" />
+                  <xs:element name="date_id" msprop:design-time-name="36c2f925-08ba-48cb-abd9-afdc6504e7d9" msprop:DbColumnName="date_id" msprop:FriendlyName="date_id" type="xs:int" />
+                  <xs:element name="customer_profile_id" msprop:design-time-name="1d6c3351-69bb-48b1-abdf-d671c49b98f3" msprop:DbColumnName="customer_profile_id" msprop:FriendlyName="customer_profile_id" type="xs:int" />
+                  <xs:element name="channel_id" msprop:design-time-name="45823aab-583f-4498-acae-ec7f4e264ca3" msprop:DbColumnName="channel_id" msprop:FriendlyName="channel_id" type="xs:int" />
+                  <xs:element name="adr" msprop:design-time-name="044a3ebd-7a23-4ee7-8f81-29fca0c98e6e" msprop:DbColumnName="adr" msprop:FriendlyName="adr" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="stays_in_weekend_nights" msprop:design-time-name="4cc91805-8673-4010-972b-00f1fb2a22d3" msprop:DbColumnName="stays_in_weekend_nights" msprop:FriendlyName="stays_in_weekend_nights" type="xs:int" minOccurs="0" />
+                  <xs:element name="stays_in_week_nights" msprop:design-time-name="55b79f10-dc39-4e70-8e6f-b02cd841d2f6" msprop:DbColumnName="stays_in_week_nights" msprop:FriendlyName="stays_in_week_nights" type="xs:int" minOccurs="0" />
+                  <xs:element name="total_nights" msprop:design-time-name="2e5d374e-29bf-4f92-8b7d-ade989a705f0" msprop:DbColumnName="total_nights" msprop:FriendlyName="total_nights" type="xs:int" minOccurs="0" />
+                  <xs:element name="total_revenue" msprop:design-time-name="d6f2973c-f1f8-44fe-8819-9e20ad32c8c1" msprop:DbColumnName="total_revenue" msprop:FriendlyName="total_revenue" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="is_canceled" msprop:design-time-name="8e0f3611-51bc-4d92-90d3-f71c16fbb0d3" msprop:DbColumnName="is_canceled" msprop:FriendlyName="is_canceled" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_CUSTOMER_PROFILE" />
+          <xs:field xpath="customer_profile_id" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_HOTEL_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_HOTEL" />
+          <xs:field xpath="hotel_id" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_DATE_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_DATE" />
+          <xs:field xpath="date_id" />
+        </xs:unique>
+        <xs:unique name="dbo_DIM_CHANNEL_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//dbo_DIM_CHANNEL" />
+          <xs:field xpath="channel_id" />
+        </xs:unique>
+        <xs:keyref name="FK_FACT_Channel" refer="dbo_DIM_CHANNEL_Constraint1">
+          <xs:selector xpath=".//dbo_FACT_RESERVATION" />
+          <xs:field xpath="channel_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_FACT_Date" refer="dbo_DIM_DATE_Constraint1">
+          <xs:selector xpath=".//dbo_FACT_RESERVATION" />
+          <xs:field xpath="date_id" />
+        </xs:keyref>
+        <xs:keyref name="FK_FACT_customer_profile_id" refer="Constraint1">
+          <xs:selector xpath=".//dbo_FACT_RESERVATION" />
+          <xs:field xpath="customer_profile_id" />
+        </xs:keyref>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="FACT_RESERVATION-DIM_HOTEL" msdata:parent="dbo_DIM_HOTEL" msdata:child="dbo_FACT_RESERVATION" msdata:parentkey="hotel_id" msdata:childkey="hotel_id" msprop:IsLogical="True" msprop:Description="" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <Hotel_x0020_DW xmlns="" />
+  </Schema>
+</DataSourceView>
